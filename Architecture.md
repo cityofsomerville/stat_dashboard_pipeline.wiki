@@ -40,3 +40,7 @@ At it's simplest, the pipeline queries the API endpoint, transforms the returned
 
 If a contributor wanted to seek an alternative type of data, or expand the types of data kept and discarded this would be where they would look (assuming it's not a change in categories, which is covered in the JSON files in `/config`.  
 The google analytics pipeline (`analytics.py`) is the simplest data transformation, and a good place for a new contributor to get their feet wet.
+
+#### `/tests`
+Unit tests are built with the python `unittest` library. A developer can run them in the terminal with `python setup.py test`.  
+Contributors, if they add or change functionality, will have to green these tests before a pull request is accepted to merge to master (they run automatically when a PR is opened or added to), and if they add functionality should be encouraged to write tests for that functionality.
