@@ -4,9 +4,9 @@ This code hits several endpoints based on clients built to the API specs, grooms
 This is the companion repo to the [stat_dashboard_frontend](https://github.com/cityofsomerville/stat_dashboard_frontend)
 
 ## Detailed Docs
-Architecture
-Troubleshooting
-Unit Tests
+### [Architecture](https://github.com/cityofsomerville/stat_dashboard_pipeline/wiki/Architecture)
+### Troubleshooting
+### Unit Tests
 
 ## Issues
 Please file found bugs or other issues here in the github repo, it's maintained and monitored.  
