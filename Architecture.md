@@ -13,6 +13,15 @@ Many outside changes (such as Socrata Data store locations, passwords, or QScend
 Remember to [validate any new JSON](https://jsonformatter.curiousconcept.com/) before committing to master.
 
 ### `/bin`
-This is a Command Line Interface for the pipeline, mostly used in production (but can be used from a QScend API IP-allowed terminal). The available commands can be 
+This is a Command Line Interface for the pipeline, mostly used in production (but can be used from a QScend API IP-allowed terminal). The available commands are:
+ - `stat_pipeline` For a normal pipeline run
+ - `stat_pipeline -i` One-off queries that dump to CSV files for upload to the Somerville Socrata instance via the Socrata UI. 
+ - `stat_pipeline -m` To run a (long) historical data dump to the QScend Data Endpoints
 
-### `stat_dashboard_pipeline`
+### `/stat_dashboard_pipeline`
+This is the main python codebase for the pipeline.  
+#### `/`:
+The primary entrance script (called by `/bin/stat_pipeline`) is `__init__.py`.  
+This root class inherits the methods from `/stat_dashboard_pipeline/config.py` to store authentication and endpoint variables, and instantiates the child classes for the four API client classes.
+#### `/clients`
+This contains the classes for the four data endpoints with some commonly used methods. These classes are all parents to the corresponding classes in the `/pipeline` directory, and so are accessible from the corresponding classes in that directory, with the exception of `socrata_client.py`, as it is not a data source.
