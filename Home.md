@@ -5,7 +5,6 @@ This is the companion repo to the [stat_dashboard_frontend](https://github.com/c
 
 ## Detailed Docs
 ### [Architecture](https://github.com/cityofsomerville/stat_dashboard_pipeline/wiki/Architecture)
-### Troubleshooting
 
 ## Issues
 Please file found bugs or other issues here in the github repo, it's maintained and monitored.  
