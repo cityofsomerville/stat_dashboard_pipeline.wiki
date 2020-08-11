@@ -27,7 +27,7 @@ cd stat_dashboard_pipeline
 ## Credentials
 Copy the `config/sample_auth.yaml` file and rename it to `auth.yaml`.   
 Put the credentials in the file within the empty quotation marks and save. Google Analytics credentials are pulled from Google Analytics via a JSON file.
-**NOTE**: To run the QScend API, you'll need to get your endpoint IP address whitelisted by [QScend support](https://qscendtechnologiesinc.zendesk.com/). 
+**NOTE**: To run the QScend API, you'll need to get your endpoint IP address passlisted by [QScend support](https://qscendtechnologiesinc.zendesk.com/). 
 
 ## Run
 ```
@@ -35,7 +35,7 @@ stat_pipeline
 ```
 
 ## Initialize
-**NOTE:** Does not store in Socrata
+**NOTE:** Does not store in Socrata  
 To initialize the data for the datasets: Simple one-off queries that dump to CSV files for upload to the Somerville Socrata instance via the UI. 
 ```
 stat_pipeline -i
